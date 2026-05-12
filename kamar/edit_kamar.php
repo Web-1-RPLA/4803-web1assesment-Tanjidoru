@@ -5,7 +5,7 @@ $id = $_GET["id"];
 $resultKmr = mysqli_query($conn, "SELECT * FROM kamar WHERE id='$id'");
 $resultKmr = mysqli_fetch_array($resultKmr);
 
-?>
+?> 
 
 <!DOCTYPE html>
 <html lang="en">

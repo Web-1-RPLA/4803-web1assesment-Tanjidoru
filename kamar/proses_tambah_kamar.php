@@ -7,7 +7,7 @@ $harga_per_malam = mysqli_real_escape_string($conn, trim($_POST['harga_per_malam
 $status = mysqli_real_escape_string($conn, trim($_POST['status']));
 
 function ifEmpty($data, $input)
-{
+{ 
     if (empty($input)) {
         echo $data . " is required";
         exit();

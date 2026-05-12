@@ -11,7 +11,7 @@ function ifEmpty($data, $input)
     if (empty($input)) {
         echo $data . " is required";
         exit();
-    }
+    } 
 }
 
 ifEmpty("nama", $nama);

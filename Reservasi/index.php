@@ -6,7 +6,7 @@ $sql = "SELECT t.nama, k.nomor_kamar, k.tipe_kamar, r.tanggal_checkin, r.tanggal
 
 $result = mysqli_query($conn, $sql);
 
-?>
+?> 
 <!DOCTYPE html>
 <html lang="en">
 

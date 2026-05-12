@@ -7,3 +7,4 @@ $sql = "DELETE FROM tamu WHERE id='$id'";
 if (mysqli_query($conn, $sql)) {
     header("Location: index.php");
 }
+ 

@@ -13,7 +13,7 @@
         .content {text-align:center; margin-top:60px; padding:20px;}
         footer {background-color:#343a40; color:white; padding:12px; text-align:center; position:fixed; bottom:0; width:100%;}
     </style>
-</head>
+</head> 
 <body>
     <header><h1>Hotel D3 RPLA Telkom University</h1></header>
     <nav>

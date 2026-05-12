@@ -13,7 +13,7 @@ $result = mysqli_query($conn, "SELECT * FROM tamu ORDER BY nama");
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
     <link rel="stylesheet" type="text/css" href="../style_mahasiswa.css">
-</head>
+</head> 
 
 <body>
     <div class="container">
