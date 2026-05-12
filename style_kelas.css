@@ -1,0 +1,70 @@
+body {
+    font-family: Arial, sans-serif; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    padding-bottom: 100px; /* Menarik form ke atas sejauh 100px */
+    box-sizing: border-box; /* Agar padding tidak merusak tinggi layar */
+}
+
+
+
+.container { 
+    text-align: center; 
+    width: 100%; /* Memastikan container mengambil ruang */
+}
+
+h1 { 
+    color: #333; /* Warna lebih gelap agar lebih profesional */
+    margin-bottom: 20px;
+}
+
+form { 
+    background-color: #fff; 
+    padding: 30px; /* Padding ditambah supaya lebih lega */
+    border-radius: 10px; /* Border lebih bulat sedikit */
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1); 
+    width: 90%; 
+    max-width: 450px; /* Ukuran lebar yang ideal untuk form login/tambah */
+    margin: 0 auto; 
+}
+
+/* Label agar lebih rapi */
+label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: #555;
+}
+
+/* Desain Input, Textarea, dan SELECT (Dropdown) */
+input[type="text"]{ 
+    width: 100%; /* Full width */
+    padding: 12px; /* Lebih besar dari sebelumnya (10px) */
+    margin-bottom: 20px; /* Jarak antar input lebih lega */
+    border-radius: 5px; 
+    border: 1px solid #ccc; 
+    box-sizing: border-box; 
+    font-size: 16px; /* Ukuran teks lebih enak dibaca */
+    background-color: #fafafa;
+}
+
+/* Tambahan khusus untuk Select agar tidak terlihat kaku */
+
+input[type="submit"] { 
+    background-color: #007bff; 
+    color: #fff; 
+    border: none; 
+    padding: 12px 30px; /* Tombol lebih besar */
+    border-radius: 5px; 
+    cursor: pointer; 
+    font-size: 16px;
+    font-weight: bold;
+    width: 100%; /* Tombol dibuat penuh agar mudah diklik */
+    transition: background-color 0.3s ease; 
+}
+
+input[type="submit"]:hover { 
+    background-color: #0056b3; 
+}
